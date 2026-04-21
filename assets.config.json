@@ -1,0 +1,94 @@
+{
+  "comfyui": {
+    "model": "anyorangemixAnything_mint.safetensors",
+    "negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, 3d, realistic, photo",
+    "steps": 25,
+    "cfg": 7,
+    "sampler": "dpm_2_ancestral"
+  },
+  "style": {
+    "base": "anime style, 2D visual novel, soft cel-shading, clean lineart, high quality illustration",
+    "lighting": "soft natural lighting, slight gradient shading",
+    "resolution": "1024x1024",
+    "background": "transparent background (PNG)"
+  },
+  "characters": [
+    {
+      "id": "haru",
+      "name": "하루",
+      "base_prompt": "Japanese high school girl, brown short bob hair, warm brown eyes, school uniform (white shirt, navy blazer, plaid skirt), gentle expression",
+      "layers": {
+        "body": "full body standing pose, arms slightly relaxed, no facial expression (neutral closed mouth, neutral eyes)",
+        "eyes": {
+          "neutral": "calm neutral eyes, forward gaze, relaxed eyelids",
+          "smile": "smiling eyes, curved upward, warm and bright",
+          "sad": "downcast eyes, slightly teary, soft eyebrows",
+          "blush": "shy eyes, slightly averted gaze, soft and warm"
+        },
+        "mouth": {
+          "neutral": "closed neutral mouth, relaxed lips",
+          "smile": "gentle warm smile, slightly open showing teeth",
+          "sad": "slightly downturned lips, quiet expression",
+          "blush": "small embarrassed smile, lips slightly pressed"
+        }
+      }
+    },
+    {
+      "id": "sei",
+      "name": "세이",
+      "base_prompt": "Japanese high school girl, long silver-white hair, sharp blue eyes, school uniform (white shirt, dark blazer, straight skirt), cool and composed expression",
+      "layers": {
+        "body": "full body standing pose, arms crossed or relaxed at sides, no facial expression",
+        "eyes": {
+          "neutral": "sharp cool eyes, direct forward gaze, composed",
+          "smile": "rare soft smile reaching eyes, slightly surprised warmth",
+          "sad": "eyes looking away, concealed sadness, long lashes drooping",
+          "blush": "slightly wide eyes, faint vulnerability, looking sideways"
+        },
+        "mouth": {
+          "neutral": "lips pressed together, composed expression",
+          "smile": "subtle cool smile, corners barely lifted",
+          "sad": "lips pressed together, controlled emotion",
+          "blush": "lips slightly parted, caught off guard expression"
+        }
+      }
+    },
+    {
+      "id": "rina",
+      "name": "리나",
+      "base_prompt": "Japanese high school girl (younger, underclassman), pink twin tails hair, large round pink eyes, school uniform with ribbon accent, energetic and cute",
+      "layers": {
+        "body": "full body standing pose, slightly bouncy posture, hands behind back or at sides, no facial expression",
+        "eyes": {
+          "neutral": "bright round eyes, curious forward gaze, open expression",
+          "smile": "sparkling wide eyes, excited and happy, stars in eyes",
+          "sad": "big teary eyes, puffed cheeks, puppy-like",
+          "blush": "eyes wide and embarrassed, looking up shyly"
+        },
+        "mouth": {
+          "neutral": "small closed mouth, natural relaxed expression",
+          "smile": "big bright smile, cheerful and open",
+          "sad": "pouty lips, lower lip slightly trembling",
+          "blush": "small 'o' shape mouth, surprised and flustered"
+        }
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "classroom",
+      "prompt": "anime high school classroom interior, sunlight streaming through large windows, rows of desks and chairs, chalkboard at front, soft warm atmosphere, no people, highly detailed",
+      "variants": ["day", "evening"]
+    },
+    {
+      "id": "hallway",
+      "prompt": "anime high school hallway, lockers along the walls, afternoon sunlight through windows, clean and quiet, soft shadows, no people, highly detailed",
+      "variants": ["day"]
+    },
+    {
+      "id": "rooftop",
+      "prompt": "anime high school rooftop, blue sky with soft clouds, chain-link fence border, peaceful atmosphere, no people, highly detailed",
+      "variants": ["day", "sunset"]
+    }
+  ]
+}
